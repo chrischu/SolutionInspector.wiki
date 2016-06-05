@@ -1,8 +1,8 @@
 # Next Version (v0.2.0)
 
 * More rules
-** NuGet references should have correct hint path
-** non-development NuGet references should have Private (=CopyLocal) set to true
+  * NuGet references should have correct hint path
+  * non-development NuGet references should have Private (=CopyLocal) set to true
 
 # Medium-Term
 
