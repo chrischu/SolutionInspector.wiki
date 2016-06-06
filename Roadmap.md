@@ -1,7 +1,9 @@
 # Next Version (v0.2.0)
 
 * 100% code coverage (or as close to it as possible)
+* Wildcard support (see #2).
 * More rules
+  * See #1
   * NuGet references should have correct hint path
   * non-development NuGet references should have Private (=CopyLocal) set to true
 
