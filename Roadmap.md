@@ -1,7 +1,7 @@
 # Next Version (v0.2.0)
 
 * Release SolutionInspector.exe on NuGet as well
-* [ ] 100% code coverage (or as close to it as possible) :white_check_mark: 
+[ ] 100% code coverage (or as close to it as possible) :white_check_mark: 
 * Wildcard support (see [#2](../issues/2))
 * More rules
   * See [#1](../issues/1)
