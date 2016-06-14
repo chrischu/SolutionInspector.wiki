@@ -2,7 +2,7 @@
 
 ## General
 
-* SolutionInspector.exe is now available on NuGet.org as well ([https://www.nuget.org/packages/SolutionInspector.Console/](https://www.nuget.org/packages/SolutionInspector.Console/)).
+* SolutionInspector.exe is now available on NuGet.org as well (<https://www.nuget.org/packages/SolutionInspector.Console/>).
 * SolutionInspector's code now has 100% coverage by tests.
 
 ## ObjectModel
