@@ -1,8 +1,5 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+# SolutionInspector Wiki
+* [Home][https://github.com/chrischu/SolutionInspector/wiki/Home]
+* [Changelog][https://github.com/chrischu/SolutionInspector/wiki/Changelog]
+** [0.1.0][https://github.com/chrischu/SolutionInspector/wiki/Changelog#0.1.0]
+* [Roadmap][https://github.com/chrischu/SolutionInspector/wiki/Roadmap]
