@@ -2,11 +2,13 @@
 
 - [x] Release SolutionInspector.exe on NuGet as well
 - [x] 100% code coverage (or as close to it as possible)
-- [ ] Wildcard support (see [#2](../issues/2))
+- [x] Wildcard support (see [#2](../issues/2))
 - [ ] More rules
   - [ ] See [#1](../issues/1)
   - [ ] NuGet references should have correct hint path
   - [ ] non-development NuGet references should have Private (=CopyLocal) set to true
+  - [ ] Project item(s) should only be included with wildcard
+  - [ ] Project item(s) should only be included without wildcard
 
 # Medium-Term
 
