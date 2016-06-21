@@ -1,8 +1,8 @@
 # Next Version (v0.2.0)
 
 - [x] Release SolutionInspector.exe on NuGet as well
-- [x] 100% code coverage (or as close to it as possible)
-- [x] Wildcard support (see [#2](../issues/2))
+- [x] 100% code coverage
+- [ ] Wildcard support (see [#2](../issues/2))
 - [ ] More rules
   - [ ] See [#1](../issues/1)
   - [ ] Project GUIDs should be unique
