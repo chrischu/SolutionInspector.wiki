@@ -2,9 +2,9 @@
 
 - [x] Release SolutionInspector.exe on NuGet as well
 - [x] 100% code coverage
-- [ ] Wildcard support (see [#2](../issues/2))
+- [x] Wildcard support (see [#2](../issues/2))
 - [ ] More rules
-  - [ ] See [#1](../issues/1)
+  - [x] See [#1](../issues/1)
   - [ ] Project GUIDs should be unique
   - [ ] NuGet references should have correct hint path
   - [ ] non-development NuGet references should have Private (=CopyLocal) set to true
