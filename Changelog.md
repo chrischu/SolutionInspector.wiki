@@ -6,7 +6,10 @@
 * SolutionInspector's code now has 100% coverage by tests.
 
 ## ObjectModel
-* SolutionInspector now has better support for project items that contain wildcards (*) in their include paths or links (IProjectItem has 3 new properties: IsLink, IsIncludedByWildcard, WildcardInclude).
+* SolutionInspector now has better support for project items that contain wildcards (*) in their include/exclude paths or links (IProjectItem has 3 new properties: IsLink, IsIncludedByWildcard, WildcardInclude, WildcardExclude).
+
+## Rules
+* AllProjectReferencesMustBeValidRule: Verifies that all ProjectReferences in the project are valid (i.e. point to existing csproj files included in the solution and have the correct project GUID). 
 
 # 0.1.0
 
