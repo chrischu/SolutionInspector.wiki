@@ -6,7 +6,7 @@
 - [ ] More rules
   - [x] See [#1](../issues/1)
   - [x] Project GUIDs should be unique
-  - [ ] NuGet references should have correct hint path
+  - [x] NuGet references should have correct hint path
   - [ ] non-development NuGet references should have Private (=CopyLocal) set to true
   - [ ] Project item(s) should only be included with wildcard
   - [ ] Project item(s) should only be included without wildcard
