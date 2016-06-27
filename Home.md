@@ -1,1 +1,1 @@
-Welcome to the SolutionInspector wiki
+Welcome to the SolutionInspector wiki!
