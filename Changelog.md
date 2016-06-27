@@ -1,11 +1,12 @@
 # Work in Progress (0.2.0)
 
 ## General
-
+### Added
 * SolutionInspector.exe is now available on NuGet.org as well (<https://www.nuget.org/packages/SolutionInspector.Console/>).
 * SolutionInspector's code now has 100% coverage by tests.
 
 ## ObjectModel
+### Added
 * SolutionInspector now has better support for project items that contain wildcards (*) in their include/exclude paths or links (IProjectItem has 3 new properties: IsLink, IsIncludedByWildcard, WildcardInclude, WildcardExclude).
 
 ## Rules
