@@ -1,5 +1,7 @@
-# Work in Progress (0.2.0)
+All notable changes to this project will be documented in this file.
+This project adheres to [Semantic Versioning](http://semver.org/).
 
+# Unreleased (planned version: 0.2.0)
 ## General
 ### Added
 * SolutionInspector.exe is now available on NuGet.org as well (<https://www.nuget.org/packages/SolutionInspector.Console/>).
